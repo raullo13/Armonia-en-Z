@@ -1,15 +1,20 @@
 # Armonía en Z
 
-> Descripción breve del propósito del proyecto.
+> Aplicación de armonía para piano
 
 ## Descripción
 
-Explica aquí qué hace **Armonía en Z** y sus objetivos principales.
+Tienes varios apartados y está orientada a estudiantes de armonía y aficionados a la música
 
 ## Características principales
 
-- **Característica 1:** Descripción breve.
-- **Característica 2:** Descripción breve.
+- **Escalas:** Descripción breve.
+- **Acordes:** Descripción breve.
+- **Voicings:** Descripción breve.
+- **Circulo de quintas:** Descripción breve.
+- **Progresiones:** Descripción breve.
+- **Acordes de paso:** Descripción breve.
+- **Arpegios:** Descripción breve.
 
 ## Instalación y uso en local
 
