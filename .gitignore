@@ -1,0 +1,75 @@
+# ==========================================
+# 1. SEGURIDAD Y CLAVES PRIVADAS
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# ==========================================
+# 2. SISTEMA OPERATIVO (macOS)
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# ==========================================
+# 3. PROYECTOS WEB Y DEPENDENCIAS
+# ==========================================
+node_modules/
+dist/
+build/
+.next/
+out/
+.vite/
+.cache/
+.parcel-cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# ==========================================
+# 4. EDITORES DE CÓDIGO E IA
+# ==========================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.cursor/
+.antigravity/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# 5. AUDIO, MÚSICA Y MULTIMEDIA PESADA
+# ==========================================
+*.wav
+*.aif
+*.aiff
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.als
+*.logicx/
+*.rpp
+*.rpp-bak
+*.band/
+*.ptx
+*.flp
+*.asd
+*.reapeaks
